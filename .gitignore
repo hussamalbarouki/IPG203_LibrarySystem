@@ -1,0 +1,8 @@
+bin/
+obj/
+tmp/
+Reports/
+Scripts/
+*.user
+*.suo
+.vs/

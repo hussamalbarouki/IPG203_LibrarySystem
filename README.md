@@ -1,4 +1,29 @@
-# نظام مكتبة - وظيفة مقرر IPG203
+# Library Management System
+
+> A C# console application demonstrating object-oriented programming through a simple library management workflow.
+
+**Stack:** C# · .NET 8 · Console application  
+**Project type:** University coursework (IPG203)
+
+## Features
+
+- Manage books, magazines, and digital books.
+- Borrow and return library items and calculate overdue fees.
+- Demonstrate interfaces, abstract classes, inheritance, polymorphism, encapsulation, delegates, and events.
+
+## Getting started
+
+Requires the .NET 8 SDK.
+
+```bash
+dotnet run
+```
+
+## Arabic documentation
+
+The original course documentation follows.
+
+## نظام مكتبة - وظيفة مقرر IPG203
 
 هذا المشروع هو تطبيق Console بسيط بلغة C# لمقرر التصميم والبرمجة غرضية التوجه IPG203.
 فكرة المشروع هي بناء نظام مكتبة صغير يوضح مبادئ البرمجة غرضية التوجه من خلال مثال عملي قابل للتشغيل.
